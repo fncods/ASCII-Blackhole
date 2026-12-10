@@ -1,0 +1,11 @@
+GLYPH NOVA 0.5.0 / TON-618
+
+Upload all files in this directory to an HTTPS static host. No Python/backend.
+From source: bun run serve (Bun only, built dist required), localhost:4173.
+A public host and boot-time autostart are not configured.
+
+No UI. Left mouse / one finger drag: 360-degree orbit. 120-second loop.
+1020 glyph columns, classic ASCII, orange-gold, 120 FPS CAP (not guarantee).
+0.5: faster inner/outer plasma, travelling hot packets, expanding energy waves,
+seeded sparks and localized flares. Geometry and cosmic background preserved.
+Artistic visualization, not a scientific GR model or observed TON-618 image.
