@@ -1,0 +1,25 @@
+GLYPH NOVA 0.5.0 / STATIC WEBSITE
+
+Upload all files in this directory to a static HTTPS host, including assets/
+and THREE-LICENSE.txt. No Python or application backend is required.
+
+From the repository root:
+  cd glyph-nova
+  bun install --frozen-lockfile
+  bun run build
+  bun run serve
+
+Build output: ../glyph-nova-website/
+Local development: http://localhost:5173
+Local static preview: http://localhost:4173
+
+For GitHub Pages, publish through Actions or put the built website at the root
+of a dedicated publishing branch. Uploading source code alone does not enable
+Pages. Opening index.html through file:// is not supported.
+
+Left-mouse drag or one-finger drag: 360-degree orbit. No interface overlays.
+1020 glyph columns, classic ASCII, orange-gold palette, 120-second loop.
+120 FPS is a cap, not a guarantee. Hardware performance varies.
+
+TON-618 is an artistic visualization, not a scientific GR solver or a faithful
+photographic reconstruction. See the repository README for details.

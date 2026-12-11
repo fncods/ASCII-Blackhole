@@ -1,0 +1,1 @@
+:root{background:#020202;color-scheme:dark}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden}#app{position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;height:100dvh}#universe{display:block;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}#universe.dragging{cursor:grabbing}
